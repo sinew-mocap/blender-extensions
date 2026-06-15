@@ -23,3 +23,17 @@ add-on under *Get Extensions* and install.
 
 The package is regenerated with `blender --command extension server-generate`;
 `index.json` is the repository listing Blender reads.
+
+## MCP server
+
+The add-on is the in-Blender half; the **blender-mcp** MCP server is the other half
+that bridges Blender to an MCP client (e.g. Claude). It is a Python package, not a
+Blender extension, so it is hosted under `server/` for download but is not listed in
+`index.json`. Install it from the hosted wheel:
+
+```sh
+uv tool install https://sinew-mocap.github.io/blender-extensions/server/chibifire_blender_mcp-2.0.0-py3-none-any.whl
+# or: pipx install <same URL>
+```
+
+Both provide a `blender-mcp` command (Python ≥ 3.10).
