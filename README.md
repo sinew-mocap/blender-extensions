@@ -19,7 +19,7 @@ add-on under *Get Extensions* and install.
 
 | Extension | ID | Version |
 |---|---|---|
-| Blender MCP | `blender_mcp_addon` | 2.0.0 |
+| Blender MCP | `blender_mcp_addon` | 2.0.1 |
 
 The package is regenerated with `blender --command extension server-generate`;
 `index.json` is the repository listing Blender reads.
@@ -32,7 +32,7 @@ Blender extension, so it is hosted under `server/` for download but is not liste
 `index.json`. Install it from the hosted wheel:
 
 ```sh
-uv tool install https://sinew-mocap.github.io/blender-extensions/server/chibifire_blender_mcp-2.0.0-py3-none-any.whl
+uv tool install https://sinew-mocap.github.io/blender-extensions/server/chibifire_blender_mcp-2.0.1-py3-none-any.whl
 # or: pipx install <same URL>
 ```
 

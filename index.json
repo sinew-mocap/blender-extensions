@@ -7,7 +7,7 @@
       "id": "blender_mcp_addon",
       "name": "Blender MCP",
       "tagline": "Connect Blender to Claude via MCP",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "type": "add-on",
       "maintainer": "K. S. Ernest (iFire) Lee <ernest.lee@chibifire.com>",
       "license": [
@@ -20,16 +20,16 @@
         "2026 K. S. Ernest (iFire) Lee"
       ],
       "permissions": {
-        "network": "Optional Poly Haven, Sketchfab, Rodin & Hunyuan 3D asset APIs",
+        "network": "Socket connection for the blender-mcp MCP bridge",
         "files": "Downloading assets and importing them into the scene"
       },
       "tags": [
         "Interface",
         "Development"
       ],
-      "archive_url": "./blender_mcp_addon-2.0.0.zip",
-      "archive_size": 25911,
-      "archive_hash": "sha256:85a07707b1b136ed53ad1c53b14806d4b76d56f0574b7c948a0abbf3658afd0f"
+      "archive_url": "./blender_mcp_addon-2.0.1.zip",
+      "archive_size": 433383,
+      "archive_hash": "sha256:bb919e2978ec985c30d9abff94af016bdfbf5c4d4bd80737c0ecba0fcbc649bf"
     }
   ]
 }
